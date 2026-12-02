@@ -1,0 +1,16 @@
+# Swift Package Manager build output
+.build/
+.swiftpm/
+Package.resolved
+
+# App bundle built by scripts/build-app.sh
+build/
+
+# macOS Finder metadata
+.DS_Store
+
+# Editor and Xcode user state
+*.xcuserstate
+xcuserdata/
+.vscode/
+.idea/
